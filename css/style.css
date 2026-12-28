@@ -813,3 +813,22 @@ h1 em {
         transition: none !important
     }
 }
+
+/* Interior works */
+#interiors .lead { max-width: 38rem; margin-bottom: 3rem }
+.mats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem }
+.mat { display: flex; flex-direction: column }
+.mat h3 { font-size: 1.7rem; margin: 1.2rem 0 .5rem }
+.mat p { font-size: .9rem }
+.mat .link { align-self: flex-start; margin-top: auto }
+.swatch { height: auto; aspect-ratio: 3/4; border-radius: 999px 999px 0 0 }
+@media (max-width: 991px) {
+    .mats { grid-template-columns: repeat(3, 1fr) }
+}
+@media (max-width: 575px) {
+    .mats { grid-template-columns: repeat(2, 1fr) }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    #nav .nav-link { margin-inline: 0; font-size: .76rem }
+    #nav .btnx { margin-left: .5rem !important; padding-inline: 1rem }
+}
